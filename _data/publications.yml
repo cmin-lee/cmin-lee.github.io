@@ -17,6 +17,7 @@
   author_note: "* joint supervision and corresponding authors"
   venue: ICLR 2027
   project: /EfM/
+  openreview: https://openreview.net/forum?id=VYHWC8PalE  # [Paper] uses arXiv instead once it is set
   code: https://github.com/cmin-lee/EfM
   video: https://youtu.be/SuAbTAPBp7M
   thumbnail: assets/images/efm.gif

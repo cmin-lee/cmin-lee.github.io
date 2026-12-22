@@ -75,7 +75,7 @@ layout: archive
 			<conference><i>{{ pub.venue }}</i>{% if pub.publication_note %} (<b>{{ pub.publication_note }}</b>){% endif %}</conference>
 			<links>
 				{% if pub.project %}<a href="{{ pub.project | relative_url }}" target="_blank">[Project]</a> {% endif %}
-				{% if pub.arXiv %}<a href="{{ pub.arXiv }}" target="_blank">[Paper]</a> {% endif %}
+				{% assign paper = pub.arXiv | default: pub.openreview %}{% if paper %}<a href="{{ paper }}" target="_blank">[Paper]</a> {% endif %}
 				{% if pub.code %}<a href="{{ pub.code }}" target="_blank">[Code]</a> {% endif %}
 				{% if pub.video %}<a href="{{ pub.video }}" target="_blank">[Video]</a> {% endif %}
 				{% if pub.pdf %}<a href="{{ pub.pdf }}" target="_blank">[PDF]</a> {% endif %}
