@@ -70,7 +70,7 @@ layout: archive
 		<desc-cell>
 			<header><b>{{ pub.title }}</b></header>
 			<authors>
-				{% for author in pub.authors %}{% if author.name contains "Changmin Lee" %}<u>{{ author.name }}</u>{% elsif author.link %}<a href="{{ author.link }}" target="_blank">{{ author.name }}</a>{% else %}{{ author.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}{% assign eq = pub.authors | map: "name" | join: "|" %}{% if eq contains "*" %} (* equal contributions){% endif %}
+				{% for author in pub.authors %}{% if author.name contains "Changmin Lee" %}<u>{{ author.name }}</u>{% elsif author.link %}<a href="{{ author.link }}" target="_blank">{{ author.name }}</a>{% else %}{{ author.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}{% assign eq = pub.authors | map: "name" | join: "|" %}{% if pub.author_note %} ({{ pub.author_note }}){% elsif eq contains "*" %} (* equal contributions){% endif %}
 			</authors>
 			<conference><i>{{ pub.venue }}</i>{% if pub.publication_note %} (<b>{{ pub.publication_note }}</b>){% endif %}</conference>
 			<links>

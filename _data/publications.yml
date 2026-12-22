@@ -1,7 +1,8 @@
 # Publications shown on the home page (newest first).
 # selected: false hides the paper under the "Selected" tab (the tab buttons appear only if some paper is unselected).
 # thumbnail: path to a teaser image; if omitted, a text placeholder with `short` is shown.
-# Own name ("Changmin Lee") is underlined automatically. Add "*" after a name for equal contribution.
+# Own name ("Changmin Lee") is underlined automatically. Add "*" after a name for equal contribution;
+# set author_note to give "*" another meaning for that paper.
 
 - key: efm
   selected: true
@@ -9,11 +10,13 @@
   title: "EfM: Simulation-Free Elastic Parameter Estimation from Observed Motion"
   authors:
     - name: Changmin Lee
-    - name: Taein Kwon
+    - name: Taein Kwon*
       link: https://taeinkwon.com/
-    - name: Tae-Kyun Kim
+    - name: Tae-Kyun Kim*
       link: https://sites.google.com/view/tkkim/
+  author_note: "* joint supervision and corresponding authors"
   venue: ICLR 2027
+  project: /EfM/
   thumbnail: assets/images/efm.gif
 
 - key: physhandi

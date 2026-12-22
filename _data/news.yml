@@ -1,6 +1,6 @@
 # News items (newest first). `text` may contain HTML. Only the first 10 are shown until "Show All" is clicked.
 - date: "Dec. 2026"
-  text: 'One paper, EfM, is accepted at ICLR 2027.'
+  text: 'One paper, <a href="/EfM/" target="_blank">EfM</a>, is accepted at ICLR 2027.'
 - date: "Apr. 2026"
   text: 'One paper, <a href="https://jyunlee.github.io/projects/physhandi/" target="_blank">PhysHanDI</a>, is accepted at ICML 2026.'
 - date: "Feb. 2026"
