@@ -17,6 +17,8 @@
   author_note: "* joint supervision and corresponding authors"
   venue: ICLR 2027
   project: /EfM/
+  code: https://github.com/cmin-lee/EfM
+  video: https://youtu.be/SuAbTAPBp7M
   thumbnail: assets/images/efm.gif
 
 - key: physhandi
