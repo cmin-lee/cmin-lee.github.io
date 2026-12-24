@@ -14,12 +14,12 @@
       link: https://taeinkwon.com/
     - name: Tae-Kyun Kim*
       link: https://sites.google.com/view/tkkim/
-  author_note: "* joint supervision and corresponding authors"
+  author_note: "* corresponding authors"
   venue: ICLR 2027
   project: /EfM/
   openreview: https://openreview.net/forum?id=VYHWC8PalE  # [Paper] uses arXiv instead once it is set
   code: https://github.com/cmin-lee/EfM
-  video: https://youtu.be/SuAbTAPBp7M
+  video: https://youtu.be/tO-xpODt9e0
   thumbnail: assets/images/efm.gif
 
 - key: physhandi
